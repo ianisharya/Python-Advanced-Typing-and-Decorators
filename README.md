@@ -14,7 +14,7 @@ This curriculum takes you from **first principles** to **expert level mastery**,
 | Day | Topic | Link |
 |-----|------|------|
 | Day 01 | Typing Mental Model + `from __future__ import annotations` | https://ianisharya.medium.com/day-01-the-typing-mental-model-from-future-b58b6a9734da |
-| Day 02 | `TypeVar` and Generic Functions | (add link) |
+| Day 02 | `TypeVar` and Generic Functions | https://ianisharya.medium.com/day-2-typevar-and-generic-functions-382b62a68069 |
 | Day 03 | `Generic[T]` and Generic Classes | (add link) |
 
 ---
